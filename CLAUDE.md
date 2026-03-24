@@ -5,11 +5,11 @@ Detailed module docs are in `packages/CLAUDE.md`, `apps/web/CLAUDE.md`, `apps/de
 
 ## Commands
 
-- **Dev server:** `bun --bun run dev` (runs on port 3000)
-- **Build:** `bun --bun run build`
-- **Preview production build:** `bun --bun run preview`
-- **Run all tests:** `bun --bun run test` (Vitest)
-- **Run a single test:** `bun --bun vitest run path/to/test.ts`
+- **Dev server:** `bun run dev` (runs on port 3000)
+- **Build:** `bun run build`
+- **Preview production build:** `bun run preview`
+- **Run all tests:** `bun run test` (Vitest)
+- **Run a single test:** `bun vitest run path/to/test.ts`
 - **Type check:** `npx tsc --noEmit`
 - **Install dependencies:** `bun install`
 - **Bump version:** `bun run bump <version>` (syncs all package.json files)
