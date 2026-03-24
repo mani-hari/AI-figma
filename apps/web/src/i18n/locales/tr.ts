@@ -460,6 +460,9 @@ const tr: TranslationKeys = {
   'variablePicker.bindToVariable': 'Değişkene bağla',
   'variablePicker.unbind': 'Değişken bağını kaldır',
   'variablePicker.noVariables': 'Tanımlanmış {{type}} değişkeni yok',
+  'sidebar.chat': 'Sohbet',
+  'sidebar.layers': 'Katmanlar',
+  'sidebar.pages': 'Sayfalar',
 } as const
 
 export default tr

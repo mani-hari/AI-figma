@@ -466,6 +466,9 @@ const ja: TranslationKeys = {
   'variablePicker.bindToVariable': '変数にバインド',
   'variablePicker.unbind': 'バインドを解除',
   'variablePicker.noVariables': '{{type}} 型の変数が定義されていません',
+  'sidebar.chat': 'チャット',
+  'sidebar.layers': 'レイヤー',
+  'sidebar.pages': 'ページ',
 } as const
 
 export default ja

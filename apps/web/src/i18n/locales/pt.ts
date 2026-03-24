@@ -463,6 +463,9 @@ const pt: TranslationKeys = {
   'variablePicker.bindToVariable': 'Vincular a variável',
   'variablePicker.unbind': 'Desvincular variável',
   'variablePicker.noVariables': 'Nenhuma variável de {{type}} definida',
+  'sidebar.chat': 'Chat',
+  'sidebar.layers': 'Camadas',
+  'sidebar.pages': 'Páginas',
 } as const
 
 export default pt

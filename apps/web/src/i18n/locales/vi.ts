@@ -460,6 +460,9 @@ const vi: TranslationKeys = {
   'variablePicker.bindToVariable': 'Gắn với biến',
   'variablePicker.unbind': 'Huỷ gắn biến',
   'variablePicker.noVariables': 'Chưa có biến {{type}} nào được định nghĩa',
+  'sidebar.chat': 'Trò chuyện',
+  'sidebar.layers': 'Lớp',
+  'sidebar.pages': 'Trang',
 } as const
 
 export default vi

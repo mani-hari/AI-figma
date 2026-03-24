@@ -451,6 +451,9 @@ const zh: TranslationKeys = {
   'variablePicker.bindToVariable': '绑定到变量',
   'variablePicker.unbind': '解除绑定',
   'variablePicker.noVariables': '未定义 {{type}} 类型的变量',
+  'sidebar.chat': '聊天',
+  'sidebar.layers': '图层',
+  'sidebar.pages': '页面',
 } as const
 
 export default zh

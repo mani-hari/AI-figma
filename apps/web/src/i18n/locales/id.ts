@@ -460,6 +460,9 @@ const id: TranslationKeys = {
   'variablePicker.bindToVariable': 'Ikat ke variabel',
   'variablePicker.unbind': 'Lepaskan variabel',
   'variablePicker.noVariables': 'Belum ada variabel {{type}} yang didefinisikan',
+  'sidebar.chat': 'Obrolan',
+  'sidebar.layers': 'Lapisan',
+  'sidebar.pages': 'Halaman',
 } as const
 
 export default id

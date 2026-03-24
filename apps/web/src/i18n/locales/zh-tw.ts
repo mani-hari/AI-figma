@@ -451,6 +451,9 @@ const zhTW: TranslationKeys = {
   'variablePicker.bindToVariable': '綁定到變數',
   'variablePicker.unbind': '解除綁定',
   'variablePicker.noVariables': '未定義 {{type}} 類型的變數',
+  'sidebar.chat': '聊天',
+  'sidebar.layers': '圖層',
+  'sidebar.pages': '頁面',
 } as const
 
 export default zhTW

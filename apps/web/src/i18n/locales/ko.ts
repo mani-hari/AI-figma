@@ -460,6 +460,9 @@ const ko: TranslationKeys = {
   'variablePicker.bindToVariable': '변수에 바인딩',
   'variablePicker.unbind': '변수 바인딩 해제',
   'variablePicker.noVariables': '{{type}} 변수가 정의되지 않았습니다',
+  'sidebar.chat': '채팅',
+  'sidebar.layers': '레이어',
+  'sidebar.pages': '페이지',
 } as const
 
 export default ko

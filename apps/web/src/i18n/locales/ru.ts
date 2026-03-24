@@ -463,6 +463,9 @@ const ru: TranslationKeys = {
   'variablePicker.bindToVariable': 'Привязать к переменной',
   'variablePicker.unbind': 'Отвязать переменную',
   'variablePicker.noVariables': 'Нет переменных типа {{type}}',
+  'sidebar.chat': 'Чат',
+  'sidebar.layers': 'Слои',
+  'sidebar.pages': 'Страницы',
 } as const
 
 export default ru

@@ -463,6 +463,9 @@ const de: TranslationKeys = {
   'variablePicker.bindToVariable': 'An Variable binden',
   'variablePicker.unbind': 'Variable lösen',
   'variablePicker.noVariables': 'Keine {{type}}-Variablen definiert',
+  'sidebar.chat': 'Chat',
+  'sidebar.layers': 'Ebenen',
+  'sidebar.pages': 'Seiten',
 } as const
 
 export default de

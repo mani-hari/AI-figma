@@ -460,6 +460,9 @@ const hi: TranslationKeys = {
   'variablePicker.bindToVariable': 'वेरिएबल से बाइंड करें',
   'variablePicker.unbind': 'वेरिएबल अनबाइंड करें',
   'variablePicker.noVariables': 'कोई {{type}} वेरिएबल परिभाषित नहीं है',
+  'sidebar.chat': 'चैट',
+  'sidebar.layers': 'परतें',
+  'sidebar.pages': 'पृष्ठ',
 } as const
 
 export default hi

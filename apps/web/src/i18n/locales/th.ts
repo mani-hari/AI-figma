@@ -460,6 +460,9 @@ const th: TranslationKeys = {
   'variablePicker.bindToVariable': 'ผูกกับตัวแปร',
   'variablePicker.unbind': 'ยกเลิกการผูกตัวแปร',
   'variablePicker.noVariables': 'ยังไม่มีตัวแปร {{type}} ที่กำหนดไว้',
+  'sidebar.chat': 'แชท',
+  'sidebar.layers': 'เลเยอร์',
+  'sidebar.pages': 'หน้า',
 } as const
 
 export default th
