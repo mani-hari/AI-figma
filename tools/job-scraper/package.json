@@ -1,0 +1,12 @@
+{
+  "name": "ai-job-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev": "bun --watch run server.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
